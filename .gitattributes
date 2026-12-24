@@ -1,7 +1,7 @@
 wwwroot/lib/** linguist-vendored
 Hospital/wwwroot/lib/** linguist-vendored
-Hospital W/Scripts/** linguist-vendored
-Hospital W/Content/** linguist-vendored
+Hospital[[:space:]]W/Scripts/** linguist-vendored
+Hospital[[:space:]]W/Content/** linguist-vendored
 Scripts/** linguist-vendored
 Content/** linguist-vendored
 *.min.js linguist-vendored
